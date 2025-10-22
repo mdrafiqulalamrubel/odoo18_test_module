@@ -1,0 +1,1 @@
+# odoo18_test_module

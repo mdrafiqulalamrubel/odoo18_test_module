@@ -1,0 +1,20 @@
+{
+    'name': 'My Module',
+    'version': '1.0',
+    'category': 'Extra Tools',
+    'summary': 'Description of your module',
+    'sequence': -100,
+    'description': """Long description of your module""",
+    'author': 'Your Name',
+    'website': 'your-website.com',
+    'depends': ['base'],
+    'data': [
+        'security/ir.model.access.csv',
+        'views/views.xml',
+    ],
+    'demo': [],
+    'installable': True,
+    'application': True,
+    'auto_install': False,
+    'license': 'LGPL-3',
+}
